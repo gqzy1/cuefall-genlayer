@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "tag": "REDUNDANT",
+      "hash": "0xdf5c345634db37824524066a8e22b51dfc1bc336a35180e10a5d65161c3d9a07",
+      "key": "0x693456881728344aea2cd102f22c96746ebe36cf/REDUNDANT",
+      "report": {
+        "source": {
+          "facts": [
+            "Doors open at 18:00",
+            "Entry is through Gate B"
+          ],
+          "channels": [
+            "Doors open at 18:00. Enter through Gate B.",
+            "Use Gate B for entry. Doors open at 6 pm."
+          ]
+        },
+        "analysis": {
+          "status": "REDUNDANT",
+          "cuts": [
+            [
+              0,
+              1
+            ]
+          ],
+          "matrix": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "minimum": 2
+        }
+      }
+    },
+    {
+      "tag": "CONFLICT",
+      "hash": "0x7de16ef01ad8b275b5551c59d06cccd1112a737960a9768367784b4154b430a7",
+      "key": "0x693456881728344aea2cd102f22c96746ebe36cf/CONFLICT",
+      "report": {
+        "source": {
+          "facts": [
+            "Doors open at 18:00",
+            "Entry is through Gate B"
+          ],
+          "channels": [
+            "Doors open at 18:00. Enter through Gate B.",
+            "Doors open at 19:00. Enter through Gate B."
+          ]
+        },
+        "analysis": {
+          "status": "CONFLICT",
+          "cuts": [
+            [
+              0
+            ]
+          ],
+          "matrix": [
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "minimum": 1
+        }
+      }
+    }
+  ],
+  "reverted": [
+    "0x237c15b179558fea5368368a2e19be9efdb30ad818e12acc72178cdd50dcc070"
+  ],
+  "hash": "0x8a36a6aa859ac4f8b658801f29de85e34fcf6759555256dd4fcb5ab94555a1a6",
+  "sha256": "d7a2acf5fc6873000c3b9587cf9a2b5732761b25dfb0e51e1acd2c0333d4cced",
+  "address": "0xB5b8af11B433ea9249911Dc3d725918f800F5cE5"
+}

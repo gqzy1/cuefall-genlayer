@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>CueFall — Notice rehearsal</title>
+  <link rel="stylesheet" href="./style.css" />
+  <header>
+    <b>◢ CueFall</b><span>STUDIONET / 61999</span
+    ><a href="https://github.com/gqzy1/cuefall-genlayer">Source ↗</a>
+  </header>
+  <main>
+    <section>
+      <small>PUBLIC NOTICE REHEARSAL</small>
+      <h1>What gets<br />lost<span>?</span></h1>
+      <p>Switch off a channel. See which instructions disappear.</p>
+      <div id="stage"></div>
+      <div id="cases"></div>
+    </section>
+    <article>
+      <h2>Run a rehearsal</h2>
+      <label
+        >Required facts · one per line<textarea id="facts" rows="3"></textarea>
+      </label>
+      <label
+        >Channels · one message per line<textarea
+          id="channels"
+          rows="5"
+        ></textarea>
+      </label>
+      <p>
+        Public forever. Use only publishable text. A temporary browser signer
+        sends a zero-cost test transaction.
+      </p>
+      <button id="publish">Publish & audit ↗</button>
+      <p role="status" id="phase"></p>
+      <a id="tx" target="_blank"></a>
+      <hr />
+      <label>Report key<input id="key" /></label
+      ><button id="load">Read finalized report</button>
+    </article>
+  </main>
+  <script type="module" src="./app.js"></script>
+</html>

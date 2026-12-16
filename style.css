@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f5f1e7;
+  color: #202420;
+  margin: 0;
+  font: 16px Arial;
+}
+header,
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 6vw;
+  gap: 3vw;
+}
+header {
+  border-bottom: 1px solid;
+  font-size: 21px;
+}
+header span,
+small,
+label,
+#phase {
+  font: bold 13px monospace;
+}
+a {
+  color: inherit;
+  font-size: 15px;
+}
+main {
+  align-items: start;
+  padding-top: 5vw;
+}
+section {
+  width: 55%;
+}
+article {
+  width: 39%;
+  padding: 2.6vw;
+  background: white;
+  border: 1px solid;
+  box-shadow: 6px 6px #222;
+}
+h1 {
+  font-size: clamp(68px, 8vw, 135px);
+  letter-spacing: -0.085em;
+  line-height: 0.85;
+  margin: 24px 0;
+}
+h1 span {
+  color: #e84520;
+}
+p {
+  line-height: 1.5;
+}
+textarea,
+input,
+button {
+  font: inherit;
+  padding: 12px;
+  border: 1px solid;
+  color: inherit;
+}
+textarea,
+input {
+  width: 100%;
+  margin: 9px 0 18px;
+  font: 16px/1.4 Arial;
+  background: #faf9f5;
+}
+button {
+  background: #d4fe60;
+  cursor: pointer;
+  margin: 3px 5px 3px 0;
+  font-weight: bold;
+}
+button:hover {
+  transform: translateY(-2px);
+}
+button:disabled {
+  opacity: 0.5;
+}
+hr {
+  margin: 24px 0;
+}
+#stage {
+  background: #202420;
+  color: white;
+  padding: 24px;
+  margin: 24px 0;
+  overflow-wrap: anywhere;
+}
+#stage button {
+  color: #222;
+}
+#stage button[aria-pressed="false"] {
+  background: #aaa;
+  text-decoration: line-through;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 18px 0;
+}
+i {
+  width: 26px;
+  flex: none;
+  text-align: center;
+  padding: 10px 0;
+  background: #494d49;
+  color: white;
+  font-style: normal;
+  transition: 0.25s;
+}
+.y {
+  background: #d4fe60;
+  color: black;
+}
+.n {
+  background: #ff6645;
+  color: black;
+}
+.off {
+  opacity: 0.25;
+  transform: scaleY(0.25);
+}
+details {
+  margin-top: 15px;
+}
+summary {
+  cursor: pointer;
+}
+@media (max-width: 800px) {
+  main {
+    display: block;
+  }
+  section,
+  article {
+    width: 100%;
+  }
+  article {
+    padding: 20px;
+    margin: 32px 0;
+  }
+  header span {
+    font-size: 10px;
+  }
+}

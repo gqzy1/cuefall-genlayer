@@ -1,0 +1,16 @@
+{
+  "name": "cuefall",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build --base=./",
+    "test": "python -m unittest -v",
+    "verify": "node live.js"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.1"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}
