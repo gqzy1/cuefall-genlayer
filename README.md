@@ -36,3 +36,9 @@ The verifier reads receipts, compares deployed source bytes by SHA-256 and reads
 ## Limits
 
 An agreed interpretation can still be wrong. Ambiguity, prompt injection and shared model bias can affect results. Review original messages before relying on a verdict. Each feed is treated as independently available. The tool cannot certify accessibility, physical delivery, translation quality or shared infrastructure. Identical normalized texts are rejected, so represent identical copies as a single feed. Public reports are immutable. Test credits and validator availability depend on StudioNet.
+
+## Browser transaction
+
+[FRAGILE on StudioNet](https://explorer-studio.genlayer.com/tx/0x8a398b1e8f3e3fd7511a3b0ac96b3e1ce8048db698d6f02d627a5d1efb30441c) was published from the production build in Chromium at 390px. The test harness forwarded browser RPC payloads unchanged through Node to the Studio endpoint. The browser signed the transaction. Run `node browser-check.js` for an independent receipt and state check.
+
+Load `0x3af61e25d32d9398f5b47e7167487e2f8fbe45ef/mxqdz3zk` and mute Feed 1. Both messages convey the opening time but only the first names Gate B. The gate disappears while the opening time survives. Indices in contract cuts start at zero. Displayed feed numbers start at one.
